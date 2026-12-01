@@ -130,16 +130,5 @@
     "summary": "BW LPG는 2026년 4분기 가용 선대 일수의 92%를 일평균 약 102,000달러에 고정했다고 발표했습니다. 이는 이전 분기 가이던스인 88,000달러 대비 상향된 수치입니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1649313/000121390026123350/0001213900-26-123350-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "d19d2cbe40f4f3b0aa17d0cc3b9f307d57a391f2249e64c62a2e1c67e04b68f0",
-    "ticker": "HPE",
-    "company": "Hewlett Packard Enterprise Co",
-    "detected_at": "2026-11-23T16:12:08-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "HPE는 FY26 실적 호조와 AI 인프라 시장에서의 경쟁력 강화를 바탕으로 FY27 가이던스를 상향 조정했습니다. FY27 매출 성장률 전망치를 27~35%로 높였으며, Non-GAAP EPS 및 잉여현금흐름(FCF) 목표치도 상향했습니다. 또한 FY27 1분기 가이던스를 새롭게 제시하며 견고한 성장세를 예고했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/0001645590-26-000097-index.htm",
-    "confidence": 1.0
   }
 ]
