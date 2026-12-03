@@ -1,5 +1,60 @@
 [
   {
+    "event_id": "993deb8778a33874afa296ee0f6c14e9e57515de41a16f02a27cf31414c9011d",
+    "ticker": "VSXY",
+    "company": "Victoria's Secret & Co.",
+    "detected_at": "2026-12-03T07:31:54-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "빅토리아 시크릿은 3분기 실적 호조와 브랜드 모멘텀을 반영하여 2026 회계연도 연간 순매출 가이던스를 기존 71.0억~71.8억 달러에서 71.97억~72.37억 달러로 상향 조정했습니다. 조정 영업이익 가이던스는 기존 5.6억~5.9억 달러에서 5.66억~5.87억 달러로 조정(하단 상향 및 상단 축소)되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "34d16db4f34410257db7cf3b939ce0be3a1fae97322742a727371b55c3604b29",
+    "ticker": "PHR",
+    "company": "Phreesia, Inc.",
+    "detected_at": "2026-12-02T16:08:20-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Phreesia는 2027 회계연도 매출 가이던스를 기존 5억 1,000만~5억 2,000만 달러에서 5억 1,800만~5억 2,000만 달러로, 조정 EBITDA 가이던스를 기존 1억 2,500만~1억 3,500만 달러에서 1억 2,900만~1억 3,100만 달러로 상향 조정했습니다. 이는 네트워크 솔루션 부문의 매출 가시성 확보에 따른 결과입니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1412408/000141240826000269/0001412408-26-000269-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "33e43784ae84dbb2b8e2c9972f142ea796289d70d68b785aa0940371a6d43bdd",
+    "ticker": "CRM",
+    "company": "Salesforce, Inc.",
+    "detected_at": "2026-12-02T16:06:37-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Salesforce는 FY27 연간 매출 가이던스 중간값을 7,500만 달러 상향 조정하여 462.5억~464억 달러로 제시했습니다. 이는 AI 제품군의 강력한 채택과 유기적 성장 재가속화에 따른 결과입니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "01c5615c2ccac2d77be477d6a0ad1b81e60fd6db57e84aa4b2542af5faff87af",
+    "ticker": "SCNI",
+    "company": "Scinai Immunotherapeutics Ltd.",
+    "detected_at": "2026-12-02T09:17:35-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Scinai는 기존 CDMO 고객과의 계약 확장을 통해 확정 서비스 수수료를 기존 510만 달러에서 750만 달러로 상향 조정했습니다. 이번 계약 확대로 운영 자금 확보 기간이 2027년 말까지 강화되었으며, 추가적인 585만 달러 규모의 잠재적 기회는 여전히 유효합니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/0001213900-26-125741-index.htm",
+    "confidence": 0.9
+  },
+  {
+    "event_id": "98af5a87314f87a7debf13745cbe367b1442b8bc8f1d1166326290c20c2dcbce",
+    "ticker": "M",
+    "company": "Macy's, Inc.",
+    "detected_at": "2026-12-02T07:04:48-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "메이시스(Macy's)는 3분기 실적 호조와 'Bold New Chapter' 전략의 성과를 바탕으로 2026 회계연도 연간 가이던스를 상향 조정했습니다. 순매출 가이던스는 기존 216.75억~218.25억 달러에서 217.25억~218.25억 달러로, 조정 주당순이익(EPS)은 기존 2.15~2.35달러에서 2.20~2.35달러로 상향되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "125ec5e72a17413b2a8b4c1022700d476941efb7dc2c73599d7df693bcd87308",
     "ticker": "OOMA",
     "company": "OOMA INC",
