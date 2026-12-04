@@ -1,5 +1,16 @@
 [
   {
+    "event_id": "07f074feeca1a5574693e22e18d5e057d19dbb8ea2fdff8f7bdce2cfd9c9440e",
+    "ticker": "BTE",
+    "company": "BAYTEX ENERGY CORP.",
+    "detected_at": "2026-12-04T06:01:16-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Baytex Energy는 두버네이 자산의 생산 성과 호조에 힘입어 2026년 4분기 생산량 가이던스를 기존 71,000 boe/d(바이킹 자산 매각 조정치 반영)에서 73,000 boe/d로 상향 조정했습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1279495/000106299326006388/0001062993-26-006388-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "e2d7b388772cfa340f4d164cccb1b8d009137e6e10f6741f2286c27ada647f22",
     "ticker": "S",
     "company": "SentinelOne, Inc.",
@@ -261,17 +272,6 @@
     "signal": "one_off_guidance",
     "summary": "다케다제약은 환율 변동 효과를 반영하여 FY2026 연간 가이던스를 상향 조정했습니다. 회사는 기존의 전략적 우선순위 실행과 신제품 출시 및 파이프라인 투자 기조를 유지하면서도, 우호적인 환율 환경을 바탕으로 연간 전망치를 상향했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000351/0001395064-26-000351-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "7670485e75321668e7f43b1890dbb2f79e30cb9ac79ef88a679e6b10df5ee029",
-    "ticker": "UFG",
-    "company": "Uni-Fuels Holdings Ltd",
-    "detected_at": "2026-11-27T09:33:02-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Uni-Fuels는 2026년 3분기까지의 견조한 실적과 4분기 성장 모멘텀을 반영하여 연간 매출 가이던스를 기존 3억 4,000만~3억 6,000만 달러에서 4억 1,000만~4억 3,000만 달러로 상향 조정했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2021688/000149315226054443/0001493152-26-054443-index.htm",
     "confidence": 1.0
   }
 ]
