@@ -251,16 +251,5 @@
     "summary": "HealthEquity는 2027 회계연도 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 14.11억~14.21억 달러에서 14.18억~14.25억 달러로, 조정 EBITDA는 기존 6.28억~6.36억 달러에서 6.43억~6.50억 달러로 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "64557222a6e1e31eb8d52f1ade7fbdce8691d246f0c3013761987651769aa6a2",
-    "ticker": "RBRK",
-    "company": "Rubrik, Inc.",
-    "detected_at": "2026-11-30T16:09:11-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Rubrik은 2027 회계연도 3분기 실적 발표에서 연간 가이던스를 상향 조정했습니다. 구독 ARR은 기존 18억 8,000만~18억 8,500만 달러에서 19억~19억 400만 달러로, 연간 매출은 기존 16억 8,500만~16억 9,300만 달러에서 17억 3,200만~17억 3,400만 달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
-    "confidence": 1.0
   }
 ]
