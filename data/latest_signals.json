@@ -1,5 +1,71 @@
 [
   {
+    "event_id": "21df5d5fcd2cf1ad75b6fe48b97ee5e1a6c5e8d9815504f84d99d4bf7695ad86",
+    "ticker": "BR",
+    "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+    "detected_at": "2026-12-08T16:16:35-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Broadridge는 2027 회계연도 가이던스를 상향 조정했습니다. 경상 매출 성장률(상수 통화 기준)은 기존 6-8%에서 7-9%로, 조정 EPS 성장률은 기존 8-12%에서 9-13%로 상향되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "53b4cca41c45def3a00767926898dd6dab0f93367a668e72acf78e05ceff0bd2",
+    "ticker": "GLOO",
+    "company": "Gloo Holdings, Inc.",
+    "detected_at": "2026-12-08T16:07:59-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Gloo Holdings은 2026 회계연도 매출 가이던스를 기존 2억 달러에서 2억 600만 달러로 상향 조정했습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/0001193125-26-491016-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "fc471013950ad9cf5c10e9f3ba6d4db3738633e27b3605f7725df191bfb21e82",
+    "ticker": "AVAV",
+    "company": "AeroVironment Inc",
+    "detected_at": "2026-12-08T16:03:59-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "AeroVironment는 2027 회계연도 가이던스를 전반적으로 상향 조정했습니다. 매출 가이던스는 기존 21.25억~22.25억 달러에서 21.75억~22.75억 달러로 상향되었으며, 비GAAP 조정 EPS 가이던스 또한 3.50~3.82달러로 제시되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "7513a67036ea9e4f298f19b74a1640c12c25ff47569fa2d7e5372b1c16789923",
+    "ticker": "ASO",
+    "company": "Academy Sports & Outdoors, Inc.",
+    "detected_at": "2026-12-08T08:03:03-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Academy Sports + Outdoors는 2026 회계연도 가이던스를 상향 조정했습니다. 순매출 전망은 기존 $6,230M~$6,355M에서 $6,330M~$6,390M으로, 조정 EPS는 $6.50~$6.90에서 $6.55~$6.95로 상향되었습니다. 또한 조정 잉여현금흐름(FCF) 전망치도 $300M~$350M에서 $370M~$390M으로 상향 조정되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "05a5f83b04b640fd4e700c60ceb30f2a907a16de8ae32e012f8763a8b42331ad",
+    "ticker": "OLLI",
+    "company": "Ollie's Bargain Outlet Holdings, Inc.",
+    "detected_at": "2026-12-08T07:05:19-05:00",
+    "source_bot": "guidance",
+    "signal": "one_off_guidance",
+    "summary": "Ollie's는 2026 회계연도 가이던스를 상향 조정했습니다. 순매출 전망치는 기존 29.28억~29.41억 달러에서 29.42억~29.49억 달러로, 조정 주당순이익(EPS)은 기존 4.57~4.65달러에서 4.63~4.67달러로 상향되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "933f4fbe45643a828c2411f9856cab5b532448f30772336b7389dd832422808c",
+    "ticker": "SUNB",
+    "company": "Sunbelt Rentals Holdings, Inc.",
+    "detected_at": "2026-12-08T07:03:20-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Sunbelt Rentals은 2027 회계연도 2분기 기록적인 실적과 견고한 시장 수요를 바탕으로 연간 가이던스를 상향 조정했습니다. 총 매출 성장률 가이던스는 기존 6~9%에서 10.5~12.5%로, 렌탈 매출 성장률은 7~10%에서 12~14%로 상향되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "07f074feeca1a5574693e22e18d5e057d19dbb8ea2fdff8f7bdce2cfd9c9440e",
     "ticker": "BTE",
     "company": "BAYTEX ENERGY CORP.",
@@ -173,83 +239,6 @@
     "signal": "guidance_up",
     "summary": "메이시스(Macy's)는 3분기 실적 호조와 'Bold New Chapter' 전략의 성과를 바탕으로 2026 회계연도 연간 가이던스를 상향 조정했습니다. 순매출 가이던스는 기존 216.75억~218.25억 달러에서 217.25억~218.25억 달러로, 조정 주당순이익(EPS)은 기존 2.15~2.35달러에서 2.20~2.35달러로 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "125ec5e72a17413b2a8b4c1022700d476941efb7dc2c73599d7df693bcd87308",
-    "ticker": "OOMA",
-    "company": "OOMA INC",
-    "detected_at": "2026-12-01T16:16:12-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Ooma는 2027 회계연도 연간 매출 가이던스를 기존 3억 3,200만~3억 3,350만 달러에서 3억 3,670만~3억 3,730만 달러로 상향 조정했습니다. 이는 비즈니스 부문의 POTS 대체 수요 증가와 AI 기능 도입에 따른 성장 모멘텀을 반영한 결과입니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1327688/000132768826000023/0001327688-26-000023-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "5b68ae0b6883c5b6517c897b717b50cec166046a71b8862b34f4e00a7dbcddcf",
-    "ticker": "GTLB",
-    "company": "Gitlab Inc.",
-    "detected_at": "2026-12-01T16:13:10-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "GitLab은 2027 회계연도 연간 매출 가이던스를 기존 11억 2,900만~11억 3,300만 달러에서 11억 5,600만~11억 5,800만 달러로 상향 조정했습니다. 이는 강력한 고객 확보 및 확장세에 따른 경영진의 자신감을 반영한 결과입니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/0001628280-26-076476-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "19204e6d27448dddda3c74cc9fdb47ce3b876debfd2d052959be1f93678bf10a",
-    "ticker": "ASAN",
-    "company": "Asana, Inc.",
-    "detected_at": "2026-12-01T16:07:00-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Asana는 2027 회계연도 연간 매출 및 비GAAP 영업이익 가이던스를 상향 조정했습니다. 연간 매출 가이던스는 기존 8억 5,850만~8억 6,350만 달러에서 8억 6,200만~8억 6,400만 달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "6b840695fe4a0aea860bf4bca05cf949dd1510bd124e72843adb56d206eeaba0",
-    "ticker": "MDB",
-    "company": "MongoDB, Inc.",
-    "detected_at": "2026-12-01T16:06:27-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "MongoDB는 2027 회계연도 전체 매출 가이던스를 기존 29.9억~30.3억 달러에서 30.55억~30.6억 달러로 상향 조정했습니다. 이는 Atlas 및 Enterprise Advanced 부문의 견조한 실적에 따른 것입니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1441816/000162828026076462/0001628280-26-076462-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "931deff651e30af2460e8fec4e996dc05d0d25fe469bd46959b431c9821d3dd7",
-    "ticker": "MRVL",
-    "company": "Marvell Technology, Inc.",
-    "detected_at": "2026-12-01T16:06:11-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Marvell은 2027 회계연도 4분기 가이던스를 제시하고, 2028 회계연도 매출 전망을 상향 조정했습니다. 4분기 매출은 39억 달러(+/- 5%)로 예상되며, AI 수요 강세에 따라 데이터 센터 부문 매출이 전년 대비 두 배 이상 성장할 것으로 전망됩니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "65b7b9e99d30e0f8429aa092d110041c826f14a6a1f2c104b4fc148c3dbe096a",
-    "ticker": "NTAP",
-    "company": "NetApp, Inc.",
-    "detected_at": "2026-12-01T16:05:15-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "NetApp은 2027 회계연도 2분기 실적 발표와 함께 연간 가이던스를 상향 조정했습니다. 연간 매출 가이던스는 기존 79.75억~82.25억 달러에서 89.25억~91.75억 달러로, 비GAAP EPS 가이던스는 기존 9.73~10.03달러에서 11.10~11.40달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "a7866188e1a0009a46e58874a5d8796ed6f9307948cd46f480bf99b2009de48d",
-    "ticker": "HQY",
-    "company": "HEALTHEQUITY, INC.",
-    "detected_at": "2026-12-01T16:02:33-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "HealthEquity는 2027 회계연도 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 14.11억~14.21억 달러에서 14.18억~14.25억 달러로, 조정 EBITDA는 기존 6.28억~6.36억 달러에서 6.43억~6.50억 달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm",
     "confidence": 1.0
   }
 ]
