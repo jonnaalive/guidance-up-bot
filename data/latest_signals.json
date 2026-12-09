@@ -207,38 +207,5 @@
     "summary": "American Outdoor Brands는 상반기 실적 호조와 긍정적인 POS 데이터를 바탕으로 2027 회계연도 연간 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 2억~2억 1천만 달러에서 2억 5백만~2억 1천만 달러로, 조정 EBITDA 가이던스는 1,450만~1,750만 달러에서 1,600만~1,750만 달러로 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "01c5615c2ccac2d77be477d6a0ad1b81e60fd6db57e84aa4b2542af5faff87af",
-    "ticker": "SCNI",
-    "company": "Scinai Immunotherapeutics Ltd.",
-    "detected_at": "2026-12-02T09:17:35-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Scinai는 기존 CDMO 고객과의 계약 확장을 통해 확정 서비스 수수료를 기존 510만 달러에서 750만 달러로 상향 조정했습니다. 이번 계약 확대로 운영 자금 확보 기간이 2027년 말까지 강화되었으며, 추가적인 585만 달러 규모의 잠재적 기회는 여전히 유효합니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/0001213900-26-125741-index.htm",
-    "confidence": 0.9
-  },
-  {
-    "event_id": "239082aae22ac76344448a29872021e01334991c31fb4ab2322a7ce5dfe01406",
-    "ticker": "CBRL",
-    "company": "CRACKER BARREL OLD COUNTRY STORE, INC",
-    "detected_at": "2026-12-02T07:28:56-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Cracker Barrel은 1분기 실적 호조에 힘입어 2027 회계연도 가이던스를 상향 조정했습니다. 총 매출 가이던스는 기존 33.25억~34억 달러에서 33.5억~34.25억 달러로, 조정 EBITDA는 기존 1.8억~2억 달러에서 1.95억~2.1억 달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1067294/000110465926133605/0001104659-26-133605-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "98af5a87314f87a7debf13745cbe367b1442b8bc8f1d1166326290c20c2dcbce",
-    "ticker": "M",
-    "company": "Macy's, Inc.",
-    "detected_at": "2026-12-02T07:04:48-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "메이시스(Macy's)는 3분기 실적 호조와 'Bold New Chapter' 전략의 성과를 바탕으로 2026 회계연도 연간 가이던스를 상향 조정했습니다. 순매출 가이던스는 기존 216.75억~218.25억 달러에서 217.25억~218.25억 달러로, 조정 주당순이익(EPS)은 기존 2.15~2.35달러에서 2.20~2.35달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm",
-    "confidence": 1.0
   }
 ]
