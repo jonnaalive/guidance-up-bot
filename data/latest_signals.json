@@ -1,5 +1,27 @@
 [
   {
+    "event_id": "b924398c5b238728ddfce0cd145a0a951c9044de1505320b66c3c126f1888098",
+    "ticker": "RENT",
+    "company": "Rent the Runway, Inc.",
+    "detected_at": "2026-12-10T08:07:12-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Rent the Runway는 2026 회계연도 조정 EBITDA 마진 가이던스를 기존 4~7%에서 7% 이상으로 상향 조정했습니다. 또한 4분기 매출 가이던스를 9,400만~9,600만 달러로, 조정 EBITDA 마진을 12~15%로 새롭게 제시했습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/0001468327-26-000107-index.htm",
+    "confidence": 1.0
+  },
+  {
+    "event_id": "20081be01b6911c11cc1f3d15ffd06282fcc3cd0dd5eca39aae3285d4e899d41",
+    "ticker": "VRA",
+    "company": "Vera Bradley, Inc.",
+    "detected_at": "2026-12-10T08:05:24-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "Vera Bradley는 2027 회계연도 매출 가이던스를 기존 $255M~$270M에서 $270M~$275M로 상향 조정했습니다. 또한 비GAAP 기준 영업손실 개선 폭을 전년 대비 최소 70%로 제시하며 수익성 개선 의지를 강조했습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/0001628280-26-078294-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "2006c9f5b523630fddde9bccb9e6b2986de8f89516b640087f6295b4c0e99f7b",
     "ticker": "SPWH",
     "company": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
@@ -96,72 +118,6 @@
     "signal": "guidance_up",
     "summary": "Baytex Energy는 두버네이 자산의 생산 성과 호조에 힘입어 2026년 4분기 생산량 가이던스를 기존 71,000 boe/d(바이킹 자산 매각 조정치 반영)에서 73,000 boe/d로 상향 조정했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1279495/000106299326006388/0001062993-26-006388-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "e2d7b388772cfa340f4d164cccb1b8d009137e6e10f6741f2286c27ada647f22",
-    "ticker": "S",
-    "company": "SentinelOne, Inc.",
-    "detected_at": "2026-12-03T16:12:01-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "SentinelOne은 2027 회계연도 연간 매출 및 영업이익 가이던스를 상향 조정했습니다. 연간 매출 가이던스는 12.09억 달러, 비GAAP 영업이익은 1.32억 달러로 제시되었습니다. 이전 가이던스(매출 12.02억~12.07억 달러, 영업이익 1.24억~1.28억 달러) 대비 상향된 수치입니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "56c987d1be11361956cf07bea2151cd46b6a6d4a7eeacf5251852a4f9c7c84ed",
-    "ticker": "DOCU",
-    "company": "DOCUSIGN, INC.",
-    "detected_at": "2026-12-03T16:06:45-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Docusign은 3분기 실적 호조와 플랫폼 전략의 모멘텀을 바탕으로 2027 회계연도 연간 매출 및 ARR 성장률 가이던스를 상향 조정했습니다. 연간 매출 가이던스는 기존 34.99억~35.07억 달러에서 35.13억~35.15억 달러로, ARR 성장률은 8.50%~9.00%에서 9.00%~9.25%로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "993deb8778a33874afa296ee0f6c14e9e57515de41a16f02a27cf31414c9011d",
-    "ticker": "VSXY",
-    "company": "Victoria's Secret & Co.",
-    "detected_at": "2026-12-03T07:31:54-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "빅토리아 시크릿은 3분기 실적 호조와 브랜드 모멘텀을 반영하여 2026 회계연도 연간 순매출 가이던스를 기존 71.0억~71.8억 달러에서 71.97억~72.37억 달러로 상향 조정했습니다. 조정 영업이익 가이던스는 기존 5.6억~5.9억 달러에서 5.66억~5.87억 달러로 조정(하단 상향 및 상단 축소)되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1856437/000185643726000029/0001856437-26-000029-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "398e067fed2d42953f5bea93af24dd19ba9c2f7a02e94df68be85da6fccffc47",
-    "ticker": "KR",
-    "company": "KROGER CO",
-    "detected_at": "2026-12-03T07:04:21-05:00",
-    "source_bot": "guidance",
-    "signal": "one_off_guidance",
-    "summary": "크로거는 2026 회계연도 조정 EPS 가이던스를 기존 5.10~5.30달러에서 5.20~5.35달러로 상향 조정했습니다. 이는 주로 LIFO 비용 기대치 하락에 따른 결과입니다. 동일 매장 매출(연료 제외) 및 조정 영업이익 가이던스는 기존 범위를 유지했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "9d9fb9dd8c55278001c4e79fc90578fc90e102ef8588ec14e90b499a74288a54",
-    "ticker": "SAIC",
-    "company": "Science Applications International Corp",
-    "detected_at": "2026-12-03T06:55:17-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "SAIC은 2027 회계연도 가이던스를 상향 조정했습니다. 매출은 기존 7.2B~7.3B USD에서 약 7.375B USD로, 조정 EPS는 10.65~10.75 USD에서 약 11.50 USD로 상향되었습니다. 조정 EBITDA 및 마진율 가이던스 또한 상향되었으며, 이는 운영 효율성 개선과 견고한 수주 성과를 반영한 결과입니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "d52c654fa2089dfb1b0c51625d628137fb8c134d4c07dca7bea1187dc7ea1e2b",
-    "ticker": "DG",
-    "company": "DOLLAR GENERAL CORP",
-    "detected_at": "2026-12-03T06:54:49-05:00",
-    "source_bot": "guidance",
-    "signal": "one_off_guidance",
-    "summary": "달러 제너럴은 3분기 실적 호조를 반영하여 2026 회계연도 가이던스를 상향 조정했습니다. 순매출 성장률은 기존 4.0~4.3%에서 4.1~4.3%로, 동일 매장 매출 성장률은 2.5~2.9%에서 2.6~2.9%로, 희석 EPS는 7.80~8.00달러에서 7.90~8.00달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm",
     "confidence": 1.0
   }
 ]
