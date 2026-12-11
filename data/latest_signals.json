@@ -108,16 +108,5 @@
     "summary": "Sunbelt Rentals은 2027 회계연도 2분기 기록적인 실적과 견고한 시장 수요를 바탕으로 연간 가이던스를 상향 조정했습니다. 총 매출 성장률 가이던스는 기존 6~9%에서 10.5~12.5%로, 렌탈 매출 성장률은 7~10%에서 12~14%로 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/2083785/000162828026077802/0001628280-26-077802-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "07f074feeca1a5574693e22e18d5e057d19dbb8ea2fdff8f7bdce2cfd9c9440e",
-    "ticker": "BTE",
-    "company": "BAYTEX ENERGY CORP.",
-    "detected_at": "2026-12-04T06:01:16-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Baytex Energy는 두버네이 자산의 생산 성과 호조에 힘입어 2026년 4분기 생산량 가이던스를 기존 71,000 boe/d(바이킹 자산 매각 조정치 반영)에서 73,000 boe/d로 상향 조정했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1279495/000106299326006388/0001062993-26-006388-index.htm",
-    "confidence": 1.0
   }
 ]
