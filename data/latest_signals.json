@@ -1,5 +1,16 @@
 [
   {
+    "event_id": "98590673e779f22524361b50899e7e80a62b81d3bf798c4cf92fc70845669874",
+    "ticker": "BSBR",
+    "company": "Banco Santander (Brasil) S.A.",
+    "detected_at": "2026-12-15T16:07:16-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "방코 산탄데르는 2026년 기초 이익(M&A 제외)이 약 145억 유로에 달할 것으로 예상하며, 이는 기존 목표치인 141억 유로를 상회하는 수준입니다. 또한 2026년 전체 기초 이익이 150억 유로를 초과할 것으로 전망하며 연간 가이던스를 상향 조정했습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1471055/000129281426005544/0001292814-26-005544-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "9f6f917d802437ba2922f4d46dc946c904ebd07b58c82f9f700d5a67149a6921",
     "ticker": "SAN",
     "company": "Banco Santander, S.A.",
@@ -63,39 +74,6 @@
     "signal": "guidance_up",
     "summary": "Skillsoft는 2027 회계연도 조정 EBITDA 가이던스를 기존 1억 800만~1억 1,600만 달러에서 1억 1,600만~1억 2,000만 달러로 상향 조정했습니다. 매출 및 잉여현금흐름 가이던스는 기존 수준을 유지했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/0001437749-26-039244-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "21df5d5fcd2cf1ad75b6fe48b97ee5e1a6c5e8d9815504f84d99d4bf7695ad86",
-    "ticker": "BR",
-    "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
-    "detected_at": "2026-12-08T16:16:35-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Broadridge는 2027 회계연도 가이던스를 상향 조정했습니다. 경상 매출 성장률(상수 통화 기준)은 기존 6-8%에서 7-9%로, 조정 EPS 성장률은 기존 8-12%에서 9-13%로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "53b4cca41c45def3a00767926898dd6dab0f93367a668e72acf78e05ceff0bd2",
-    "ticker": "GLOO",
-    "company": "Gloo Holdings, Inc.",
-    "detected_at": "2026-12-08T16:07:59-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Gloo Holdings은 2026 회계연도 매출 가이던스를 기존 2억 달러에서 2억 600만 달러로 상향 조정했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2069785/000119312526491016/0001193125-26-491016-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "fc471013950ad9cf5c10e9f3ba6d4db3738633e27b3605f7725df191bfb21e82",
-    "ticker": "AVAV",
-    "company": "AeroVironment Inc",
-    "detected_at": "2026-12-08T16:03:59-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "AeroVironment는 2027 회계연도 가이던스를 전반적으로 상향 조정했습니다. 매출 가이던스는 기존 21.25억~22.25억 달러에서 21.75억~22.75억 달러로 상향되었으며, 비GAAP 조정 EPS 가이던스 또한 3.50~3.82달러로 제시되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
     "confidence": 1.0
   }
 ]
