@@ -1,5 +1,16 @@
 [
   {
+    "event_id": "f2fa32bc55cb044e1b23af93491c4cd43e35fe4278d2079f9a1508f32f656ee6",
+    "ticker": "CTAS",
+    "company": "CINTAS CORP",
+    "detected_at": "2026-12-17T08:32:31-05:00",
+    "source_bot": "guidance",
+    "signal": "guidance_up",
+    "summary": "신타스(Cintas)는 2027 회계연도 연간 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 121.5억~122.7억 달러에서 122.4억~123.0억 달러로, 조정 주당순이익(EPS) 가이던스는 기존 5.45~5.54달러에서 5.55~5.61달러로 상향되었습니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "07bd56262163590453858062cd23ba0317cea99e7c806579e195f505a91a7a0e",
     "ticker": "JBL",
     "company": "JABIL INC",
