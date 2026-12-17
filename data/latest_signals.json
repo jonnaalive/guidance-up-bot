@@ -64,27 +64,5 @@
     "summary": "Vera Bradley는 2027 회계연도 매출 가이던스를 기존 $255M~$270M에서 $270M~$275M로 상향 조정했습니다. 또한 비GAAP 기준 영업손실 개선 폭을 전년 대비 최소 70%로 제시하며 수익성 개선 의지를 강조했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/0001628280-26-078294-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "2006c9f5b523630fddde9bccb9e6b2986de8f89516b640087f6295b4c0e99f7b",
-    "ticker": "SPWH",
-    "company": "SPORTSMAN'S WAREHOUSE HOLDINGS, INC.",
-    "detected_at": "2026-12-09T16:11:07-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Sportsman's Warehouse는 2026 회계연도 매출 가이던스를 상향 조정했습니다. 동일 매장 매출 성장률은 기존 -1.0%~2.0%에서 1.0%~2.0%로, 조정 EBITDA는 기존 3,000만~3,600만 달러에서 3,200만~3,500만 달러로 조정되었습니다(하단 상향). 자본 지출(CAPEX)은 2,000만 달러 미만으로 제시되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1132105/000119312526492051/0001193125-26-492051-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "cc8661215c5f414fff9670a9a5cc1b2d71b3644574fc8c7b8b29285b9e9c8bc5",
-    "ticker": "SKIL",
-    "company": "Skillsoft Corp.",
-    "detected_at": "2026-12-09T16:06:28-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Skillsoft는 2027 회계연도 조정 EBITDA 가이던스를 기존 1억 800만~1억 1,600만 달러에서 1억 1,600만~1억 2,000만 달러로 상향 조정했습니다. 매출 및 잉여현금흐름 가이던스는 기존 수준을 유지했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1774675/000143774926039244/0001437749-26-039244-index.htm",
-    "confidence": 1.0
   }
 ]
