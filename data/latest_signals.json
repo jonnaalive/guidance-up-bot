@@ -31,16 +31,5 @@
     "summary": "Jabil은 2027 회계연도 가이던스를 상향 조정했습니다. 매출은 기존 445억 달러에서 504억 달러로, 핵심 영업이익률은 6.1%에서 6.5%로, 핵심 주당순이익(EPS)은 17.55달러에서 22.25달러로 각각 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "98590673e779f22524361b50899e7e80a62b81d3bf798c4cf92fc70845669874",
-    "ticker": "BSBR",
-    "company": "Banco Santander (Brasil) S.A.",
-    "detected_at": "2026-12-15T16:07:16-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "방코 산탄데르는 2026년 기초 이익(M&A 제외)이 약 145억 유로에 달할 것으로 예상하며, 이는 기존 목표치인 141억 유로를 상회하는 수준입니다. 또한 2026년 전체 기초 이익이 150억 유로를 초과할 것으로 전망하며 연간 가이던스를 상향 조정했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1471055/000129281426005544/0001292814-26-005544-index.htm",
-    "confidence": 1.0
   }
 ]
