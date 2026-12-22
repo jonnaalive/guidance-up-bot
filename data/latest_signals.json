@@ -1,5 +1,16 @@
 [
   {
+    "event_id": "dc4cc4d879fd9a7c7ecdc08c3ecfd4df3a8ac84823f80f94c2af54e08d906fdb",
+    "ticker": "KMX",
+    "company": "CARMAX INC",
+    "detected_at": "2026-12-22T09:51:09-05:00",
+    "source_bot": "guidance",
+    "signal": "one_off_guidance",
+    "summary": "카맥스는 2027 회계연도 중고차 마진 감소폭을 기존 200달러 미만에서 150달러 미만으로 상향 조정했으며, EPP 마진 증가폭 또한 기존 35달러에서 60달러로 상향했습니다. 이는 'Shift into GEAR' 전략의 성과와 운영 효율성 개선에 따른 결과입니다.",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000116/0001170010-26-000116-index.htm",
+    "confidence": 1.0
+  },
+  {
     "event_id": "f2fa32bc55cb044e1b23af93491c4cd43e35fe4278d2079f9a1508f32f656ee6",
     "ticker": "CTAS",
     "company": "CINTAS CORP",
@@ -30,17 +41,6 @@
     "signal": "guidance_up",
     "summary": "방코 산탄데르는 2026년 기초 이익(M&A 제외)이 약 145억 유로에 달할 것으로 예상하며, 이는 기존 목표치인 141억 유로를 상회하는 수준입니다. 또한 2026년 전체 기초 이익이 150억 유로를 초과할 것으로 전망하며 연간 가이던스를 상향 조정했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1471055/000129281426005544/0001292814-26-005544-index.htm",
-    "confidence": 1.0
-  },
-  {
-    "event_id": "9f6f917d802437ba2922f4d46dc946c904ebd07b58c82f9f700d5a67149a6921",
-    "ticker": "SAN",
-    "company": "Banco Santander, S.A.",
-    "detected_at": "2026-12-15T09:00:20-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "방코 산탄데르는 2026년 기초 이익(underlying profit)이 기존 목표치인 141억 유로를 상회하는 약 145억 유로(M&A 제외, 비교 기준)에 이를 것으로 전망하며 가이던스를 상향 조정했습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/891478/000095010326019243/0000950103-26-019243-index.htm",
     "confidence": 1.0
   }
 ]
