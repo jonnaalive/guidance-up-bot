@@ -42,16 +42,5 @@
     "summary": "방코 산탄데르는 2026년 기초 이익(underlying profit)이 기존 목표치인 141억 유로를 상회하는 약 145억 유로(M&A 제외, 비교 기준)에 이를 것으로 전망하며 가이던스를 상향 조정했습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/891478/000095010326019243/0000950103-26-019243-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "7bd00fa484bc362b8d1a580d64613aa0ae14039315c3f89cf19cf3da3cfd6560",
-    "ticker": "KMTS",
-    "company": "KESTRA MEDICAL TECHNOLOGIES, LTD.",
-    "detected_at": "2026-12-14T16:05:59-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Kestra Medical Technologies는 FY27 매출 가이던스를 기존 1억 4,100만 달러에서 1억 4,300만 달러로 상향 조정했습니다. 이는 전년 대비 50% 성장을 의미합니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1877184/000119312526495917/0001193125-26-495917-index.htm",
-    "confidence": 1.0
   }
 ]
