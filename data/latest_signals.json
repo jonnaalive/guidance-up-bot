@@ -20,16 +20,5 @@
     "summary": "신타스(Cintas)는 2027 회계연도 연간 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 121.5억~122.7억 달러에서 122.4억~123.0억 달러로, 조정 주당순이익(EPS) 가이던스는 기존 5.45~5.54달러에서 5.55~5.61달러로 상향되었습니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "07bd56262163590453858062cd23ba0317cea99e7c806579e195f505a91a7a0e",
-    "ticker": "JBL",
-    "company": "JABIL INC",
-    "detected_at": "2026-12-16T07:33:12-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "Jabil은 2027 회계연도 가이던스를 상향 조정했습니다. 매출은 기존 445억 달러에서 504억 달러로, 핵심 영업이익률은 6.1%에서 6.5%로, 핵심 주당순이익(EPS)은 17.55달러에서 22.25달러로 각각 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm",
-    "confidence": 1.0
   }
 ]
