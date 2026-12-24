@@ -9,16 +9,5 @@
     "summary": "카맥스는 2027 회계연도 중고차 마진 감소폭을 기존 200달러 미만에서 150달러 미만으로 상향 조정했으며, EPP 마진 증가폭 또한 기존 35달러에서 60달러로 상향했습니다. 이는 'Shift into GEAR' 전략의 성과와 운영 효율성 개선에 따른 결과입니다.",
     "source_url": "https://www.sec.gov/Archives/edgar/data/1170010/000117001026000116/0001170010-26-000116-index.htm",
     "confidence": 1.0
-  },
-  {
-    "event_id": "f2fa32bc55cb044e1b23af93491c4cd43e35fe4278d2079f9a1508f32f656ee6",
-    "ticker": "CTAS",
-    "company": "CINTAS CORP",
-    "detected_at": "2026-12-17T08:32:31-05:00",
-    "source_bot": "guidance",
-    "signal": "guidance_up",
-    "summary": "신타스(Cintas)는 2027 회계연도 연간 가이던스를 상향 조정했습니다. 매출 가이던스는 기존 121.5억~122.7억 달러에서 122.4억~123.0억 달러로, 조정 주당순이익(EPS) 가이던스는 기존 5.45~5.54달러에서 5.55~5.61달러로 상향되었습니다.",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm",
-    "confidence": 1.0
   }
 ]
